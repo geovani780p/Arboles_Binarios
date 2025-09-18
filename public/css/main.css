@@ -1,0 +1,82 @@
+
+#contenido_arbol{
+  position: relative;
+  width: 100%;
+  height: 340px;            
+  border: 1px solid #f1f2f8;
+  overflow: hidden;         
+  box-sizing: border-box;
+}
+
+#titulo {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+#lbl_expresion {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+
+#contenido_arbol span.btn{
+  width: 26px;
+  height: 26px;
+  line-height: 26px;
+  font-size: 12px;
+  padding: 0;
+}
+
+
+#contenido_arbol .btn{
+  box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+
+#svg_arbol {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+#contenido_arbol{
+  background-color: rgba(221, 229, 217, 0.741);
+  position: relative;   
+  height: 340px;        
+  border: 1px solid #68748a; 
+}
+
+
+.nodo {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7c3081;
+    font-weight: 600;
+    z-index: 1;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+} 
+
+.nodo.leaf {
+    background: #198754;
+}
+
+
+.nodo.op {
+    background: #00ff77;
+}
+
+
+body {
+    background-image: url('../img/hola.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
